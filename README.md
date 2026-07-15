@@ -1,4 +1,13 @@
-## SQL-datacamp-projects
+## Databases_class
+Assignments for 'Databases' class.\
+Ex. 1: Introduction to SQL, string comparison, value ranges, ORDER BY, IS NULL\
+Ex. 2: COUNT, SUM, MIN, MAX\
+Ex. 3–5: JOIN, CONCAT, conditions\
+Ex. 6: Views, stored procedures\
+Ex. (Colloquium 1): Review\
+Set operations: UNION, INTERSECT, EXCEPT
+
+## Datacamp projects
 
 - ⭐ [Analyzing Students' Mental Health](https://www.datacamp.com/datalab/w/b320536c-0375-4826-9cb5-e0a4118f5ba6/edit)\
   Impact of length of stay on international students\
