@@ -1,4 +1,4 @@
-# SQL-datacamp-projects
+## SQL-datacamp-projects
 
 - ⭐ [Analyzing Students' Mental Health](https://www.datacamp.com/datalab/w/b320536c-0375-4826-9cb5-e0a4118f5ba6/edit)\
   Impact of length of stay on international students\
