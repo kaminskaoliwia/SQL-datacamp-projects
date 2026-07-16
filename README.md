@@ -9,7 +9,11 @@ Set operations: UNION, INTERSECT, EXCEPT
 
 ## Datacamp projects
 
-- ⭐ [Analyzing Students' Mental Health](https://www.datacamp.com/datalab/w/b320536c-0375-4826-9cb5-e0a4118f5ba6/edit)\
+- ⭐ [Time-Series Analysis: London Public Transportation](https://www.datacamp.com/datalab/w/3dabc784-5add-4518-9ed8-c62eab88730d/edit)\
+  Running Totals\
+  Aggregating data with ROLLUP, CUBE and GROUPING SETS\
+  WORK IN PROGRESS...
+-  ⭐ [Analyzing Students' Mental Health](https://www.datacamp.com/datalab/w/b320536c-0375-4826-9cb5-e0a4118f5ba6/edit)\
   Impact of length of stay on international students\
   High-Risk Outliers: students deviating from region and gender averages\
   Impact of japanese language proficiency in student well-being: international vs domestic students
